@@ -1,4 +1,23 @@
+# Rock-Paper-Scissors
 
+A simple Rock-Paper-Scissors game played in the terminal.
+
+In this game, 'R' stands for rock, 'P' stands for paper, and 'S' stands for scissors.
+
+You can enter the letters in either uppercase or lowercase.
+
+The computer will randomly choose one as well.
+
+You can play multiple rounds until you enter 'Q' or 'q' to quit.
+
+At the end of the game, your final score will be displayed:
+
+```text
+Total: 7 ; Win: 3 ; Draw: 2 ; Lose: 2
+```
+
+
+### The following part is my personal English practice.
 
 This is the game Rock-Scissors-Cloth.
 
@@ -30,23 +49,7 @@ Like Total: 7 ; Win: 3 ; Draw: 2 ; Lose: 2, which means you play 7 rounds, and w
 
 
 
-# Rock-Paper-Scissors
 
-A simple Rock-Paper-Scissors game played in the terminal.
-
-In this game, 'R' stands for rock, 'P' stands for paper, and 'S' stands for scissors.
-
-You can enter the letters in either uppercase or lowercase.
-
-The computer will randomly choose one as well.
-
-You can play multiple rounds until you enter 'Q' or 'q' to quit.
-
-At the end of the game, your final score will be displayed:
-
-```text
-Total: 7 ; Win: 3 ; Draw: 2 ; Lose: 2
-```
 
 
 
