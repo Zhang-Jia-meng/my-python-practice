@@ -8,24 +8,24 @@ draw=0
 
 while True: # The "T" should be uppercase!
 
-	user_choice = input("R, S, C or Q:").upper()
+	user_choice = input("R,P,S or Q:").upper()
 	
 	if user_choice == "Q":
 		print("Total:",total,"; Win:",win,"; Draw:",draw, "; Lose:",lose)
 		break
 
-	if user_choice not in ("R","S","C"):
+	if user_choice not in ("R","P","S"):
 		print("Invalid choice!")
 		continue
 
-	choice = {1:"R", 2:"S", 3:"C"}
+	choice = {1:"R", 2:"P", 3:"S"}
 	computer_choice = choice[random.randint(1,3)]
 	total +=1
 	
 	if user_choice == computer_choice:
 		draw +=1
 		print("It's a draw!")
-	elif user_choice + computer_choice in ("RS", "SC", "CR"):
+	elif user_choice + computer_choice in ("RS", "SP", "PR"):
 		win +=1
 		print("You win!")
 	else:
